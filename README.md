@@ -13,4 +13,4 @@ TypeScript · JavaScript · React · Node.js · Python · SQLite · HTML · CSS
 
 ## Contact
 
-[GitHub](https://github.com/vansaintcold) · [Sing Tiles issues](https://github.com/vansaintcold/Sing-Tiles/issues) · [Batchwork issues](https://github.com/vansaintcold/Batchwork/issues)
+[GitHub](https://github.com/vansaintcold) · [Linkedin](https://www.linkedin.com/in/vanshika-vani-813b56382/) · 
