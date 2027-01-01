@@ -1,4 +1,4 @@
-# Hi, I'm vansaintcold 👋
+# Hi, I'm vanshika 
 
 I build interactive projects and practical web applications, from rhythm games to data import workflows.
 
